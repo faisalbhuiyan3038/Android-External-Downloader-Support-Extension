@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intent Downloader Pro</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <header class="header">
+      <h1>🚀 Intent Downloader</h1>
+      <div class="toggle-row master-toggle">
+        <span>Interception</span>
+        <label class="switch">
+          <input type="checkbox" id="toggle-enabled" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Default Action</h2>
+      <div class="radio-group" id="default-action">
+        <label class="radio-option">
+          <input type="radio" name="defaultAction" value="ask" checked>
+          <span class="radio-mark"></span>
+          <span>Always ask</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="defaultAction" value="external">
+          <span class="radio-mark"></span>
+          <span>Always external</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="defaultAction" value="browser">
+          <span class="radio-mark"></span>
+          <span>Always browser</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>File Type Filter</h2>
+      <p class="hint">Only intercept these extensions. Leave empty to intercept all.</p>
+      <input type="text" id="file-types" class="text-input"
+             placeholder="apk, zip, rar, pdf, mp4, mkv">
+    </section>
+
+    <section class="section">
+      <h2>Site Blacklist</h2>
+      <p class="hint">Never intercept on these domains, one per line.</p>
+      <textarea id="blacklist" class="text-input textarea"
+                placeholder="drive.google.com&#10;example.com" rows="3"></textarea>
+    </section>
+
+    <section class="section stats-section">
+      <h2>Stats</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-value" id="stat-total">0</span>
+          <span class="stat-label">Intercepted</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-external">0</span>
+          <span class="stat-label">External</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-browser">0</span>
+          <span class="stat-label">Browser</span>
+        </div>
+      </div>
+      <button id="reset-stats" class="btn-reset">Reset Stats</button>
+    </section>
+
+    <footer class="footer">
+      <span class="save-indicator" id="save-indicator">✓ Saved</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+Android External Downloader Support is a powerful and versatile browser extension designed to bring the advanced download management capabilities commonly found on Android devices directly into your desktop browser experience. This extension bridges the gap between your browser and external Android download managers by intelligently intercepting download attempts and providing seamless integration with Android's download capabilities through specially crafted intents. It empowers users to redirect downloads from their browser to an Android download manager of their choice, enhancing how large files, custom file types, and complex download scheduling are handled.
+
+Once installed, Android External Downloader Support monitors all downloads initiated in your browser, offering customizable options to handle these tasks either within the browser’s native downloader or by passing them off to an external Android application. This feature unlocks Android-exclusive functionality such as pause/resume support, multi-threaded acceleration, and finely tuned scheduling, which are typically unavailable in standard desktop browsers. As a result, users who need more control over downloads or prefer the superior performance and organizational features of Android download managers can significantly improve their workflow between desktop and mobile environments.
+
+The extension includes robust customization options to suit different user preferences and needs. Users can specify which file types should be intercepted for external handling and create domain blacklists that exclude certain websites from redirection. Flexibility extends to prompting behavior: users may choose to be asked on each download whether to use the external downloader, always redirect downloads automatically, or keep files downloading via the browser by default. This fine-grained control ensures that Android External Downloader Support adapts well to different download habits and scenarios.
+
+Android External Downloader Support offers an intuitive popup interface that simplifies managing preferences and tracking download statistics. From this interface, users can conveniently see the total downloads processed, how many were handled externally versus internally, and easily toggle the extension’s interception capabilities. The extension’s architecture employs a background service worker and content scripts to guarantee smooth operation with minimal resource consumption, covering downloads initiated from any URL. Advanced permissions support includes handling cookies and managing active browser tabs, ensuring reliable processing of authenticated downloads across various websites.
+
+As an experimental extension, Android External Downloader Support may exhibit varying performance depending on the browser used. It is optimized for Chromium-based browsers other than Microsoft Edge, where Edge’s built-in download prompt cannot be suppressed by the extension and must be dismissed manually. This limitation does not occur in browsers like Vivaldi, Kiwi, or Firefox. Users should be aware of this behavior while using the extension in different environments.
+
+Ideal for students frequently shifting downloads between devices, professionals requiring enhanced file management, or anyone who prefers advanced Android downloader capabilities, Android External Downloader Support transforms your browser into a smarter, more connected hub for managing downloads seamlessly across platforms.
+
+Key Features:  
+- Intelligent download interception that detects and manages file downloads from all websites with customizable rules.  
+- Android intent integration enabling automatic routing of downloads to external Android download managers for enhanced control.  
+- Customization of intercepted file types and domains, allowing users to define which downloads are redirected or ignored.  
+- Flexible download handling modes: choose between manual prompts, automatic external routing, or browser-native downloading.  
+- Detailed popup interface displaying download statistics, including counts of external and browser-managed downloads.  
+- Support for browser-native permissions handling (cookies and active tabs), ensuring downloads from authenticated pages process smoothly.  
+- User-friendly popup UI to configure settings, view statistics, and toggle extension features easily.
+
+How It Works:  
+1. Install Android External Downloader Support into your preferred Chromium-based browser.  
+2. Access the popup interface and customize your preferences: enable or disable the extension, select your preferred download handling mode, specify file types to intercept, and add any domains to the blacklist.  
+3. Initiate a file download from any website as usual.  
+4. The extension intercepts the download request and, based on your configured actions, either prompts you to choose the download method or automatically redirects the download to an external Android download manager using an Android intent.  
+5. If prompted, select the desired action—use an external downloader or continue within the browser—and proceed with the download.  
+6. Monitor download statistics on the popup interface, displaying totals for externally handled and browser-managed downloads.  
+7. Adjust your settings at any time to refine control and tailor the extension’s behavior to fit your evolving download routines.
+
+Privacy: - No personal data collected.

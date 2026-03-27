@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Android External Downloader Support",
+  "version": "1.1",
+  "description": "Intercepts downloads and routes them to Android download managers.",
+  "permissions": [
+    "downloads",
+    "cookies",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/16x16.png",
+    "48": "icons/48x48.png",
+    "128": "icons/128x128.png"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
